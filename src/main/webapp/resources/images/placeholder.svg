@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Product image placeholder">
+  <rect width="800" height="600" fill="#eef2f7"/>
+  <rect x="120" y="110" width="560" height="380" rx="18" fill="#ffffff" stroke="#cbd5e1" stroke-width="6"/>
+  <circle cx="285" cy="245" r="58" fill="#f5b942"/>
+  <path d="M170 430l150-145 95 90 75-70 140 125H170z" fill="#d8dee8"/>
+  <text x="400" y="535" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#64748b">ShopSphere Product</text>
+</svg>
